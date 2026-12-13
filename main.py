@@ -7,8 +7,10 @@ Typed, stared at, deleted — every single time.
 
 import os
 
-# The unsent reply, sharpened: the boss isn't managing, he's hitting F5
-# on a person and wondering why the page won't load faster.
+# The unsent reply, sharpened after a re-read: the boss isn't managing,
+# he's hitting F5 on a person and wondering why the page won't load
+# faster. The screen-share detail is the exact moment that sells it —
+# the update he asked for was already on his screen.
 ENTRY = (
     "You sent '??' four minutes after assigning it, then 'any update?' "
     "while I was screen-sharing myself doing it — I'm not slow, "
